@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme {
+  --color-blue-900: #27272A;  /* sidebar, buttons, headings */
+  --color-blue-800: #3F3F46;  /* button hover */
+  --color-blue-100: #FFEDD5;  /* category badges */
+  --color-blue-50:  #FFF7ED;  /* unread notification background */
+}
+@layer components {
+  .btn { @apply bg-blue-900 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-800 inline-flex items-center gap-2 cursor-pointer; }
+  .btn-o { @apply border border-gray-300 text-gray-700 px-3 py-1.5 rounded-lg text-sm hover:bg-gray-100 inline-flex items-center gap-1 cursor-pointer; }
+  .input { @apply w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-900/30; }
+  .card { @apply bg-white rounded-xl border border-gray-200 p-5; }
+}
+body { @apply bg-gray-100 text-gray-800; font-family: system-ui, sans-serif; }
