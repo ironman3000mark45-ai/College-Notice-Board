@@ -19,10 +19,8 @@ Roles: **Student** (view notices, notifications) and **Admin** (manage notices, 
    npm run dev               # http://localhost:5173
    ```
 ## Accounts
-- Admin: `admin@college.edu` / `admin123` (created only by the seed script)
-- Demo student: `student@college.edu` / `student123` (CSE, Year 2)
+- Demo Admin: `admin@college.edu` / `admin123` (created only by the seed script)
+- Demo student: `student@college.edu` / `student123` 
 - More students: use the **Register** page.
 
-## Demo flow
-Admin: create a notice targeted to "CSE" or "Year 2" and publish -> log in as student -> bell shows unread count -> open notification.
-A student registered in another department/year will not see that notice.
+
